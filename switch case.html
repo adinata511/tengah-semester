@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>switch case</title>
+<select>
+<h1>switch - case</h1>
+<label for="warna_lampu">warna_lampu</label>
+<!--menggunakan event onchange-->
+<!-- onchange dieksekusi ketika nilai dari elemennya berubah -->
+ <!--this.value == mengirimkan vaalue -->
+<select name="warna_lampu" id="warna_lampu" onchange="generateArti(this.value);">
+    <option value=""disable selected>- pilih warna - </option>
+    <option value="merah">merah</option>
+    <option value="kuning">kuning</option>
+    <option value="hijau">hijau</option>
+</select>
+<hr/>
+
+<h1 id="hasil"></h1>
+
+<script>
+    //function generate arti (warna) {
+    
+//}
+
+// membuat arrow fuction
+   const generateArti = (warna) => {
+    let arti = "";
+    // if (warna === "merah") {
+    //    arti = "berhenti"
+    // }
+    // else if (warna === "kuning") {
+    //     arti ="hati-hati"
+    // }
+    // else if (warna === "hijau")  {
+    //      arti="jalan";
+    // }
+
+    switch (warna) {
+        case "merah":
+            arti = "berhenti";
+            break;
+            case "kuning":
+            arti = "hati-hati";
+            break;
+            default:
+        case "hijau":
+         arti ="jalan";
+         break;
+     }
+
+document.getElementById('hasil').innerHTML = arti;
+
+
+
+}
+
+{
+}
+
+</script>
+
+    
+</body>
+</html>

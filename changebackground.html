@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>changeBackgroundcolour</title>
+</head>
+<body>
+    <select>
+<h1>switch - case</h1>
+<label for="warna_lampu">warna_lampu</label>
+<!--menggunakan event onchange-->
+<!-- onchange dieksekusi ketika nilai dari elemennya berubah -->
+ <!--this.value == mengirimkan vaalue -->
+<select name="warna_lampu" id="warna_lampu" onchange="generateArti(this.value);">
+    <option value=""disable selected>- pilih warna - </option>
+    <option value="red">red</option>
+    <option value="blue">blue</option>
+    <option value="yellow">yellow</option>
+    <option value="orange">orange</option>
+    <option value="black">black</option>
+</select>
+<hr/>
+
+<h1 id="hasil"></h1>
+
+<script>
+    //function generate arti (warna) {
+    
+//}
+
+// membuat arrow fuction
+   const generateArti = (warna) => {
+    let arti = "";
+    // if (warna === "merah") {
+    //    arti = "berhenti"
+    // }
+    // else if (warna === "kuning") {
+    //     arti ="hati-hati"
+    // }
+    // else if (warna === "hijau")  {
+    //      arti="jalan";
+    // }
+
+    switch (warna) {
+        case "merah":
+            arti = "berhenti";
+            break;
+            case "kuning":
+            arti = "hati-hati";
+            break;
+            default:
+        case "hijau":
+         arti ="jalan";
+         break;
+     }
+
+document.getElementById('hasil').innerHTML = arti;
+
+
+
+}
+
+{
+}
+
+</script>
+
+    
+</body>
+</html>
+     <h2>ubah warna</h2>
+
+    
+
+    <button onclick="changeBackgroundcolour();">ubah warna background</button>
+    
+    <script>
+            function changeBackgroundcolour () {
+                let color = ["red" , "blue" , "yellow" , "orange", "black"];
+                let index = Math.floor (Math.random() * color.length)
+                console.log(index);
+                console.log(color [index]);
+                document.body.style.backgroundColor = color [index];
+
+            }
+    
+    </script>         
+      <button><a href="welcome.html">KEMBALI=></a></button>
+
+</body>
+</html>
